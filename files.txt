@@ -1,0 +1,3 @@
+.oh-my-zsh/themes/ori.zsh-theme
+.zprofile
+.zshrc
