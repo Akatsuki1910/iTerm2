@@ -1,6 +1,7 @@
 alias python='python3'
 alias py='python3'
 alias cls='clear'
+alias allUpdate='brew update && brew upgrade && brew cleanup'
 local ZSH_DEBUG_CMD
 
 # brew 　の場合
