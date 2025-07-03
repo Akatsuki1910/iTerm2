@@ -104,3 +104,10 @@ source $ZSH/oh-my-zsh.sh
 export PATH="$HOME/.local/share/aquaproj-aqua/bin:$PATH"
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 setopt +o nomatch
+
+# bun completions
+[ -s "/Users/nakamura-ikuto/.bun/_bun" ] && source "/Users/nakamura-ikuto/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
