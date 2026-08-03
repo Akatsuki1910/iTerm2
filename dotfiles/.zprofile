@@ -36,6 +36,11 @@ setopt correct
 SPROMPT="correct: $RED%R$DEFAULT -> $GREEN%r$DEFAULT ? [Yes/No/Abort/Edit] => "
 
 export PATH=/opt/homebrew/bin:$PATH
-export PATH="$HOME/.nodenv/bin:$PATH"
-eval "$(nodenv init -)"
+export VOLTA_HOME="$HOME/.volta"
+export PATH="$VOLTA_HOME/bin:$PATH"
 #eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# Added by OrbStack: command-line tools and integration
+# This won't be added again if you remove it.
+source ~/.orbstack/shell/init.zsh 2>/dev/null || :
+export PATH="$HOME/.volta/bin:$PATH"

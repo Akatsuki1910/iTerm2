@@ -103,7 +103,9 @@ source $ZSH/oh-my-zsh.sh
 
 export PATH="$HOME/.local/share/aquaproj-aqua/bin:$PATH"
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
-setopt +o nomatch
+if [ -n "$ZSH_VERSION" ]; then
+  setopt nonomatch
+fi
 
 # bun completions
 [ -s "/Users/nakamura-ikuto/.bun/_bun" ] && source "/Users/nakamura-ikuto/.bun/_bun"
@@ -111,3 +113,9 @@ setopt +o nomatch
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+
+. "$HOME/.local/bin/env"
+
+export NVM_DIR="$HOME/.nvm"
+  [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
+  [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
