@@ -2,6 +2,17 @@ alias python='python3'
 alias py='python3'
 alias cls='clear'
 alias allUpdate='brew update && brew upgrade && brew cleanup'
+allCleanup() {
+  local d before after
+  before=$(df -k / | awk 'NR==2{print $4}')
+  for d in ~/Library/Caches ~/.pyenv/cache ~/.Trash; do
+    [[ -d $d ]] || continue
+    find "$d" -mindepth 1 -maxdepth 1 -exec rm -rf {} + 2>/dev/null
+    echo "cleaned: $d"
+  done
+  after=$(df -k / | awk 'NR==2{print $4}')
+  echo "freed: $(( (after - before) / 1024 )) MB"
+}
 alias reload='source ~/.zshrc'
 local ZSH_DEBUG_CMD
 
