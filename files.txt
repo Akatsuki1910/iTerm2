@@ -1,3 +1,5 @@
 .oh-my-zsh/themes/ori.zsh-theme
 .zprofile
 .zshrc
+.claude/settings.json
+.claude/statusline.sh

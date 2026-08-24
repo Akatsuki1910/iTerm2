@@ -17,3 +17,9 @@ sh from-copy.sh
 ```sh
 https://github.com/powerline/fonts/blob/master/SourceCodePro/Source%20Code%20Pro%20for%20Powerline.otf
 ```
+
+リンクされてないやついないかチェック
+
+```sh
+find dotfiles -type f -exec stat -f '%l  %N' {} \;
+```
