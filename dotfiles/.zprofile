@@ -1,7 +1,7 @@
 alias python='python3'
 alias py='python3'
 alias cls='clear'
-alias allUpdate='brew update && brew upgrade && brew cleanup'
+alias allUpdate='brew update && brew upgrade --yes && brew cleanup'
 allCleanup() {
   local d before after
   before=$(df -k / | awk 'NR==2{print $4}')
