@@ -160,8 +160,9 @@ alias allUpdate='brew update && brew upgrade --yes && brew cleanup'
 allCleanup() {
   local d before after
   before=$(df -k / | awk 'NR==2{print $4}')
-  for d in ~/Library/Caches ~/.pyenv/cache ~/.Trash; do
+  for d in ~/Library/Caches ~/.pyenv/cache ~/.Trash ~/Library/Application\ Support/Claude/vm_bundles; do
     [[ -d $d ]] || continue
+    echo "cleaning: $d"
     find "$d" -mindepth 1 -maxdepth 1 -exec rm -rf {} + 2>/dev/null
     echo "cleaned: $d"
   done
