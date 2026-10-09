@@ -23,3 +23,12 @@ https://github.com/powerline/fonts/blob/master/SourceCodePro/Source%20Code%20Pro
 ```sh
 find dotfiles -type f -exec stat -f '%l  %N' {} \;
 ```
+
+homebrewの移動
+
+```sh
+# 元のPCでこれを実行
+brew bundle dump --global
+# 新しいPCでこれを実行
+brew bundle --global
+```
