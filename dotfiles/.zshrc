@@ -156,6 +156,7 @@ alias py='python3'
 alias cls='clear'
 alias reload='exec zsh -l'     # source ~/.zshrc は PATH と compinit が二重になる
 alias allUpdate='brew update && brew upgrade --yes && brew cleanup'
+alias spi='spicetify update && spicetify restore backup && spicetify apply'
 
 allCleanup() {
   local d before after
@@ -169,3 +170,4 @@ allCleanup() {
   after=$(df -k / | awk 'NR==2{print $4}')
   echo "freed: $(( (after - before) / 1024 )) MB"
 }
+export CLOUDSDK_PYTHON=/opt/homebrew/bin/python3
