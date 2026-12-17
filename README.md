@@ -1,5 +1,11 @@
 # iTerms2
 
+最初
+
+```sh
+sh setup.sh
+```
+
 dotfiles をセット
 
 ```sh
